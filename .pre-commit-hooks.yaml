@@ -1,0 +1,7 @@
+- id: clang-format
+  name: clang-format
+  description: Format C and C++ with clang-format using the project's .clang-format.
+  entry: clang-format -i --style=file
+  language: python
+  additional_dependencies: ["clang-format==21.1.6"]
+  types_or: [c, c++]
