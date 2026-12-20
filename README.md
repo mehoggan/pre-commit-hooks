@@ -1,6 +1,6 @@
 # pre-commit-hooks
-<br>
-A place to store pre-commit hooks for git using the [pre-commit](https://pre-commit.com/) utility.
+
+Hooks for the [pre-commit](https://pre-commit.com/) framework, shared across my repositories.
 
 | hook | purpose | usage |
 |---|---|---|
