@@ -1,3 +1,7 @@
+# Placeholder package. pre-commit installs `language: python` hooks by running
+# `pip install .` on this repository, so it must be installable. The hooks
+# themselves are defined in .pre-commit-hooks.yaml. Do not delete.
+
 [build-system]
 requires = ["setuptools>=61"]
 build-backend = "setuptools.build_meta"
